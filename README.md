@@ -3,7 +3,7 @@
 > MoonTV / LunaTV / 月饼TV / KatelyaT 视频源订阅配置中心
 > 仓库：`https://github.com/heardic/MoonTV-config`
 
-本项目整理并维护一套可直接导入 MoonTV / LunaTV 类客户端的采集接口配置，同时提供 API 健康检测、Base58 订阅转换、Cloudflare 中转代理与网页编辑器。项目结构与功能参考 [hafrey1/LunaTV-config](https://github.com/hafrey1/LunaTV-config)，源数据使用本仓库自有清单。
+本项目整理并维护一套可直接导入 MoonTV / LunaTV 类客户端的采集接口配置，同时提供 API 健康检测、Base58 订阅转换、Cloudflare 中转代理与网页编辑器。
 
 ---
 
