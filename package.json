@@ -1,0 +1,12 @@
+{
+  "name": "moontv-base58",
+  "version": "1.0.0",
+  "description": "Convert MoonTV-config.json to Base58",
+  "main": "encode.js",
+  "scripts": {
+    "encode": "node encode.js"
+  },
+  "dependencies": {
+    "bs58": "^5.0.0"
+  }
+}
