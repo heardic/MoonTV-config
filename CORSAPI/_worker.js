@@ -156,6 +156,26 @@ async function handleRequest(request) {
   return handleHomePage(currentOrigin, defaultPrefix)
 }
 
+// 🚨 SSRF 防护：判断目标主机是否为内网/环回/云元数据地址
+function isForbiddenHost(hostname) {
+  const host = hostname.toLowerCase().replace(/^\[|\]$/g, '')
+  if (host === 'localhost' || host.endsWith('.localhost') || host.endsWith('.local')) return true
+  if (host === '::1' || host === '0.0.0.0') return true
+  if (host === '169.254.169.254') return true // 云元数据端点
+  const ipv4 = host.match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/)
+  if (ipv4) {
+    const [a, b] = [Number(ipv4[1]), Number(ipv4[2])]
+    if (a === 10) return true // 10.0.0.0/8
+    if (a === 127) return true // 127.0.0.0/8
+    if (a === 169 && b === 254) return true // 169.254.0.0/16
+    if (a === 172 && b >= 16 && b <= 31) return true // 172.16.0.0/12
+    if (a === 192 && b === 168) return true // 192.168.0.0/16
+    if (a === 0) return true // 0.0.0.0/8
+  }
+  if (/^(::ffff:)?f[cd][0-9a-f]{2}:/i.test(host) || host.startsWith('fe80:')) return true // IPv6 ULA/link-local
+  return false
+}
+
 // ---------- 代理请求处理子模块 ----------
 async function handleProxyRequest(request, targetUrlParam, currentOrigin) {
   // 🚨 防止递归调用自身
@@ -178,6 +198,12 @@ async function handleProxyRequest(request, targetUrlParam, currentOrigin) {
   } catch {
     await logError('proxy', { message: 'Invalid URL', url: fullTargetUrl })
     return errorResponse('Invalid URL', { url: fullTargetUrl }, 400)
+  }
+
+  // 🚨 防止 SSRF：禁止访问内网地址、回环地址及云元数据端点
+  if (isForbiddenHost(targetURL.hostname)) {
+    await logError('proxy', { message: 'Forbidden target host', url: fullTargetUrl })
+    return errorResponse('Forbidden target host', { url: fullTargetUrl }, 400)
   }
 
   try {
