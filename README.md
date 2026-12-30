@@ -96,12 +96,12 @@ npm run encode
 
 <!-- 以下区块由 .github/workflows/build-check-encode.yml 每日自动更新，请勿手动编辑 -->
 
-## API 状态（最近更新：2026-12-30 06:36 CST）
+## API 状态（最近更新：2026-12-31 07:53 CST）
 
 - 总 API 数量：95
 - 成功 API 数量：75
 - 失败 API 数量：20
-- 平均可用率：76.5%
+- 平均可用率：76.6%
 - 完美可用率（100%）：62 个
 - 高可用率（80%-99%）：9 个
 - 中等可用率（50%-79%）：2 个
@@ -181,13 +181,13 @@ npm run encode
 | ✅ | AV-老色逼资源 | [Link](https://apilsbzy1.com) | [Link](https://apilsbzy1.com/api.php/provide/vod) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | AV-香奶儿资源 | [Link](https://www.gdlsp.com) | [Link](https://www.gdlsp.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
 | ✅ | AV-黄AV资源 | [Link](https://www.pgxdy.com) | [Link](https://www.pgxdy.com/api/json.php) | ✅ | 29 | 1 | 96.7% | ✅✅✅✅✅✅✅ |
-| ✅ | 黄色资源啊啊 | - | [Link](https://hsckzy888.com/api.php/provide/vod) | ✅ | 27 | 3 | 90.0% | ✅✅✅✅✅✅✅ |
+| ✅ | 黄色资源啊啊 | - | [Link](https://hsckzy888.com/api.php/provide/vod) | ✅ | 28 | 2 | 93.3% | ✅✅✅✅✅✅✅ |
 | ✅ | AV-souav资源 | [Link](https://api.souavzy.vip) | [Link](https://api.souavzy.vip/api.php/provide/vod) | ❌ | 26 | 4 | 86.7% | ✅✅✅✅✅✅✅ |
 | ✅ | 魔爪资源 | - | [Link](https://mozhuazy.com/api.php/provide/vod) | ❌ | 22 | 8 | 73.3% | ✅✅✅✅✅✅✅ |
-| ✅ | 细胞采集黄色 | - | [Link](https://www.xxibaozyw.com/api.php/provide/vod) | ❌ | 17 | 13 | 56.7% | ✅✅✅✅✅✅✅ |
+| ✅ | 细胞采集黄色 | - | [Link](https://www.xxibaozyw.com/api.php/provide/vod) | ❌ | 18 | 12 | 60.0% | ✅✅✅✅✅✅✅ |
 | 🚨 | 华为吧资源 | - | [Link](https://huawei8.live/api.php/provide/vod) | ❌ | 12 | 18 | 40.0% | ❌❌❌❌❌❌❌ |
-| ✅ | TV-黑木耳 | [Link](https://json.heimuer.xyz) | [Link](https://json.heimuer.xyz/api.php/provide/vod) | ❌ | 7 | 23 | 23.3% | ❌❌❌✅✅✅✅ |
-| ✅ | TV-黑木耳点播 | [Link](https://json02.heimuer.xyz) | [Link](https://json02.heimuer.xyz/api.php/provide/vod) | ❌ | 7 | 23 | 23.3% | ❌❌❌✅✅✅✅ |
+| ✅ | TV-黑木耳 | [Link](https://json.heimuer.xyz) | [Link](https://json.heimuer.xyz/api.php/provide/vod) | ❌ | 7 | 23 | 23.3% | ❌❌✅✅✅✅✅ |
+| ✅ | TV-黑木耳点播 | [Link](https://json02.heimuer.xyz) | [Link](https://json02.heimuer.xyz/api.php/provide/vod) | ❌ | 7 | 23 | 23.3% | ❌❌✅✅✅✅✅ |
 | 🚨 | AV-AIvin | - | [Link](http://lbapiby.com/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | AV-百万资源 | [Link](https://api.bwzyz.com) | [Link](https://api.bwzyz.com/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
 | 🚨 | AV-色南国 | [Link](https://api.sexnguon.com) | [Link](https://api.sexnguon.com/api.php/provide/vod) | ❌ | 0 | 30 | 0.0% | ❌❌❌❌❌❌❌ |
